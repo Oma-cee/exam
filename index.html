@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exam</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+ <!-- Header -->
+        <header>
+            <h1>Exam Results Dashboard</h1>
+            <p class="subtitle">Academic Performance Summary - Fall 2024</p>
+        </header>
+
+        <!-- Performance Summary Section -->
+        <section class="summary-section">
+            <div class="summary-card">
+                <div class="summary-card-label">Overall Average</div>
+                <div class="summary-card-value">87.5%</div>
+                <div class="summary-card-detail status-good">Excellent performance</div>
+                <div class="performance-bar">
+                    <div class="performance-fill" style="width: 87.5%"></div>
+                </div>
+            </div>
+
+            <div class="summary-card">
+                <div class="summary-card-label">Highest Score</div>
+                <div class="summary-card-value">96%</div>
+                <div class="summary-card-detail">Mathematics</div>
+                <div class="performance-bar">
+                    <div class="performance-fill" style="width: 100%"></div>
+                </div>
+            </div>
+
+            <div class="summary-card">
+                <div class="summary-card-label">Lowest Score</div>
+                <div class="summary-card-value">78%</div>
+                <div class="summary-card-detail">English Literature</div>
+                <div class="performance-bar">
+                    <div class="performance-fill average" style="width: 78%"></div>
+                </div>
+            </div>
+
+            <div class="summary-card">
+                <div class="summary-card-label">Subjects Passed</div>
+                <div class="summary-card-value">9/10</div>
+                <div class="summary-card-detail status-excellent">1 subject needs attention</div>
+                <div class="performance-bar">
+                    <div class="performance-fill" style="width: 90%"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tables Section -->
+        <section class="tables-section">
+            <!-- Core Subjects Table -->
+            <div class="table-group">
+                <div class="table-header">
+                    <h2>Core Subjects</h2>
+                </div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Subject</th>
+                            <th>Total Marks</th>
+                            <th>Obtained Marks</th>
+                            <th>Percentage</th>
+                            <th>Grade</th>
+                            <th>Performance</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Mathematics</td>
+                            <td>100</td>
+                            <td>96</td>
+                            <td>96%</td>
+                            <td><span class="grade-badge grade-a">A+</span></td>
+                            <td>
+                                <div class="performance-bar">
+                                    <div class="performance-fill" style="width: 96%"></div>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Physics</td>
+                            <td>100</td>
+                            <td>91</td>
+                            <td>91%</td>
+                            <td><span class="grade-badge grade-a">A</span></td>
+                            <td>
+                                <div class="performance-bar">
+                                    <div class="performance-fill" style="width: 91%"></div>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Chemistry</td>
+                            <td>100</td>
+                            <td>88</td>
+                            <td>88%</td>
+                            <td><span class="grade-badge grade-a">A</span></td>
+                            <td>
+                                <div class="performance-bar">
+                                    <div class="performance-fill" style="width: 88%"></div>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Biology</td>
+                            <td>100</td>
+                            <td>85</td>
+                            <td>85%</td>
+                            <td><span class="grade-badge grade-b">B+</span></td>
+                            <td>
+                                <div class="performance-bar">
+                                    <div class="performance-fill good" style="width: 85%"></div>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Elective & Language Subjects Table -->
+            <div class="table-group">
+                <div class="table-header">
+                    <h2>Elective & Language Subjects</h2>
+                </div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Subject</th>
+                            <th>Total Marks</th>
+                            <th>Obtained Marks</th>
+                            <th>Percentage</th>
+                            <th>Grade</th>
+                            <th>Performance</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>English Language</td>
+                            <td>100</td>
+                            <td>82</td>
+                            <td>82%</td>
+                            <td><span class="grade-badge grade-b">B+</span></td>
+                            <td>
+                                <div class="performance-bar">
+                                    <div class="performance-fill good" style="width: 82%"></div>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>English Literature</td>
+                            <td>100</td>
+                            <td>78</td>
+                            <td>78%</td>
+                            <td><span class="grade-badge grade-c">C+</span></td>
+                            <td>
+                                <div class="performance-bar">
+                                    <div class="performance-fill average" style="width: 78%"></div>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>History</td>
+                            <td>100</td>
+                            <td>89</td>
+                            <td>89%</td>
+                            <td><span class="grade-badge grade-a">A</span></td>
+                            <td>
+                                <div class="performance-bar">
+                                    <div class="performance-fill" style="width: 89%"></div>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Geography</td>
+                            <td>100</td>
+                            <td>86</td>
+                            <td>86%</td>
+                            <td><span class="grade-badge grade-a">A</span></td>
+                            <td>
+                                <div class="performance-bar">
+                                    <div class="performance-fill" style="width: 86%"></div>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Economics</td>
+                            <td>100</td>
+                            <td>90</td>
+                            <td>90%</td>
+                            <td><span class="grade-badge grade-a">A</span></td>
+                            <td>
+                                <div class="performance-bar">
+                                    <div class="performance-fill" style="width: 90%"></div>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Computer Science</td>
+                            <td>100</td>
+                            <td>93</td>
+                            <td>93%</td>
+                            <td><span class="grade-badge grade-a">A+</span></td>
+                            <td>
+                                <div class="performance-bar">
+                                    <div class="performance-fill" style="width: 93%"></div>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </div>   
+</body>
+</html>
